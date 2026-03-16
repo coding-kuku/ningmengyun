@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ningmengyun Accountset Manager"
+  short_description: "Switch or create 柠檬云账套 via Playwright"
+  default_prompt: "Use this skill to switch to an existing 柠檬云账套 by keyword, or create a new one after collecting the required fields."

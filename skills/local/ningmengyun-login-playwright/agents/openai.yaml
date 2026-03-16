@@ -1,0 +1,4 @@
+interface:
+  display_name: "柠檬云登录"
+  short_description: "Playwright CLI 自动登录柠檬云财税，校验已进入登录后首页并输出必要日志"
+  default_prompt: "按标准流程登录柠檬云财税网页端，处理可能的扫码/密码登录切换与验证码，只做到确认进入登录后首页为止；若缺少账号或密码则提示提供，并且仅在真实环境执行。使用 skills/local/ningmengyun-login-playwright/scripts/run_login_flow.sh。"

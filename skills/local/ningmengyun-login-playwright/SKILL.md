@@ -12,6 +12,9 @@ description: Automate the 柠檬云财税 (ningmengyun.com) login flow with Play
 - Run this skill only in a real environment. Do not run the login script inside a Codex sandbox.
 - Expect fragile UI steps (captcha / popups). Use `--headed` and be ready to do a quick manual action when required.
 
+
+
+
 ## Quick start (fast, repeatable)
 
 1) Set credentials as env vars, or let the script prompt for them interactively:

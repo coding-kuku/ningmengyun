@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ningmengyun Assisting Accounting"
+  short_description: "Import and review customer/supplier auxiliary accounting"
+  default_prompt: "Use this skill to add customer and supplier auxiliary-accounting entries in 柠檬云, including review of disputed candidates before import."

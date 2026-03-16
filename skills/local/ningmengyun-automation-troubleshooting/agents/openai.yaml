@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ningmengyun Automation Troubleshooting"
+  short_description: "Guide for common Playwright and page-state issues on 柠檬云"
+  default_prompt: "Use this skill to diagnose common 柠檬云 automation issues such as stale sessions, false accountset switches, popup interception, and navigation/login inconsistencies."

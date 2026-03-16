@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ningmengyun Subject Manager"
+  short_description: "Classify流水并决定是否新增科目或明细科目"
+  default_prompt: "Use this skill to analyze workbook transaction types, decide whether 柠檬云 needs new subjects or detail subjects, avoid unnecessary customer or supplier name-based subjects, and add justified subjects under the correct parent account."
