@@ -77,6 +77,7 @@ In practice, use a fresh non-empty snapshot to resolve the refs for `请输入�
 - Prefer `fill`/`click` with fresh refs for inputs and buttons. When refs are hard to target, use the DOM fallbacks in `references/selectors.md`.
 - If a **captcha/拼图验证** appears (“拖动下方拼图完成验证”), do not attempt to bypass it. Solve it manually in headed mode, then continue.
 - If the login dialog defaults to QR: switch to 密码登录, or use QR if the account requires it.
+- If the QR panel shows an expired-code state such as `二维码过期` or `请点击刷新`, treat that as a normal login failure mode. Refresh the QR code or switch to `密码登录` before continuing.
 - The script prompts for `NMY_PHONE` / `NMY_PASSWORD` when they are missing and a TTY is available. In non-interactive mode, export them first.
 - The script rejects sandboxed runs by checking `CODEX_SANDBOX` and `CODEX_SANDBOX_NETWORK_DISABLED`.
 - Fresh snapshot checks require the file to be newer than the current step and non-empty before refs are extracted.

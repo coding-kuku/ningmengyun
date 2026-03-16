@@ -19,7 +19,11 @@ Use this skill after the correct 柠檬云账套 is already active. Pair it with
 6. Add only missing entries:
    - use batch import when the page template and file upload path are available
    - use manual add for one-off fixes or small corrections
-7. Verify the final lists and counts in 柠檬云.
+7. Check voucher-readiness before reporting success:
+   - if later vouchers will use `应收账款`, confirm the subject is configured as `辅助核算 -> 客户`
+   - if later vouchers will use `应付账款`, confirm the subject is configured as `辅助核算 -> 供应商`
+   - verify at least one representative receipt voucher line and one representative payment voucher line can actually open the expected auxiliary selector
+8. Verify the final lists and counts in 柠檬云.
 
 ## Workbook Heuristics
 
@@ -184,6 +188,31 @@ After import or manual edits:
 - confirm the specific target names appear
 - confirm mistaken names were not imported, or were removed if already imported
 - if correcting mistakes, verify the name is removed from the wrong category and preserved in the correct category
+- if the next task is voucher entry, do not stop at list verification; also verify live voucher usability
+
+## Voucher-Readiness Guardrail
+
+Adding customers or suppliers is not enough by itself.
+
+Observed failure mode in this workspace:
+
+- auxiliary-accounting master data was imported correctly
+- but `应收账款` / `应付账款` were not configured to use that auxiliary accounting
+- voucher entry then reached the real business step and had to stop for rework
+
+Practical rule:
+
+- treat `辅助核算` and `科目管理` as one chained workflow when the user's end goal is voucher entry
+- before reporting the auxiliary step complete, check whether the downstream voucher subjects are wired to the correct auxiliary category
+- prefer fixing the subject configuration immediately rather than discovering the gap later during voucher entry
+
+Minimum handoff checks to the voucher-entry step:
+
+- customer names needed by receipt vouchers exist in `客户`
+- supplier names needed by payment vouchers exist in `供应商`
+- `1122 应收账款` uses `辅助核算 -> 客户`
+- `2202 应付账款` uses `辅助核算 -> 供应商`
+- one live voucher test confirms the expected auxiliary selector appears
 
 Minimum post-import checks:
 

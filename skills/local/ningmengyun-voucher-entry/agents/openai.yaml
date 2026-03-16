@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ningmengyun Voucher Entry"
+  short_description: "Enter and validate real 柠檬云 vouchers"
+  default_prompt: "Use this skill to enter 柠檬云 vouchers from workbook data, verify receivable and payable auxiliary-accounting behavior before bulk entry, and save vouchers while catching configuration gaps early."
